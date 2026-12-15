@@ -58,7 +58,7 @@ The repository focuses on the following areas:
 
 The complete interview preparation PDF is available in this repository.
 
-👉 **[View Interview Preparation PDF](./NikahForever_SDE1_Flutter_Interview_Preparation.pdf)**
+
 
 ## 🎯 Who Can Benefit?
 
